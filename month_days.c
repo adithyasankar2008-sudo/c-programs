@@ -1,5 +1,4 @@
 // Shows the number of days in a given month and year//
-//Fix swapped February day messages//
 #include<stdio.h>
 int main(){
 int month;
@@ -17,10 +16,10 @@ printf("number of days:30");
 break;
 case 2:
 if((year%4==0)&&(year%100!=0)||(year%400==0)){
-printf("leap year that is 28 days in this month");
+printf("leap year that is 29 days in this month");
 }
 else{
-printf("not a leap year that is 29 days");}
+printf("not a leap year that is 28 days");}
 break;}
 return 0;
 }
