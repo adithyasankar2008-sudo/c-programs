@@ -1,3 +1,4 @@
+\\count_vowel.c:counts the vowels in a sentence\\
 #include<stdio.h>
 #include<string.h>
 int countvowel(char arr[],int n){
