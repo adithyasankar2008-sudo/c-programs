@@ -1,4 +1,4 @@
-\\programs i wrote while learning c in my first year of cse\\
+// Shows the number of days in a given month and year//
 #include<stdio.h>
 int main(){
 int month;
