@@ -1,3 +1,4 @@
+\\student_record.c:gets record of three students and then prints them\\
 #include<stdio.h>
 struct student{
     int roll;
