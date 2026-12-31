@@ -7,5 +7,7 @@ C programs from my first year of CSE (Cybersecurity).
 - month_days.c: shows the number of days in a month
 - count_vowels.c:counts the vowels in a sentence
 ## How to run
+```
 gcc prime_check.c -o program
 ./program
+```
